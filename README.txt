@@ -1,5 +1,1 @@
-welcome to first repository
-modifying and tracking changes.
-this change will be unstaged
-Git branching and merging.
-Git branching and merging.
+This project is about Git version control.
